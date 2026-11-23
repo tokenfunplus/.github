@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://tokenfunplus.github.io/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="#what-were-building"><b>Our projects</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.8"><b>Download Cove</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9"><b>Download Cove</b></a> &nbsp;·&nbsp;
   <a href="#build-with-us"><b>Build with us</b></a>
 </p>
 
@@ -17,27 +17,27 @@
 
 **AI chat for Mac · Public beta**
 
-<p><a href="https://www.hicove.io/"><img src="https://raw.githubusercontent.com/tokenfunplus/.github/main/profile/assets/cove.png?v=8" width="100%" alt="Cove — a little more room for your AI. Blue and teal wave logo and the actual Beta 8 research workspace with saved References and simulated conversation and source data."></a></p>
+<p><a href="https://www.hicove.io/"><img src="https://raw.githubusercontent.com/tokenfunplus/cove/v0.1.0-beta.9/docs/images/local-speech-discover.jpg" width="100%" alt="Cove On this Mac > Discover, showing managed local speech downloads in an isolated workspace. No personal history or credentials."></a></p>
 
-Your models and saved sources, in one workspace. Compare up to four answers, research a question, explore a selected passage, and review revisions in the answer workbench.
+Local models, saved sources, and reusable project context, in one Mac workspace. Choose local chat or a configured Provider, compare answers, research a question, and review revisions in the answer workbench.
 
-**New in Beta 8:**
+**New in Beta 9:**
 
-- Turn on the globe to let a compatible model search when needed. New conversations start with Web search off; you can also read a public webpage explicitly and preview its extracted text.
-- Configure Tavily, Linkup, or Exa separately from your model provider. Search keys use macOS Keychain, and each model response has its own search and page-read limits.
-- Follow inline citations and References to saved evidence. Search excerpts stay distinct from full page reads, and saved sources follow retries, branches, and exports. A citation identifies a source; it does not verify a claim.
+- **Chat and search on this Mac.** Download integrated Qwen chat models and BGE document search. Select documents, inspect original sections, and attach chosen results. **Only on this Mac** rejects remote chat targets and suppresses Web research. Small-model answers remain experimental.
+- **Listen in English or Chinese.** Choose from five local speech bundles, read saved answers or selected passages, and export a WAV. Debate can read new participant turns sequentially; listening and generation have separate pause controls.
+- **Give Projects a shared starting point.** Reuse instructions, background, and selected files or webpages. Choose **Always include** or **Search when needed** for each material. Every turn retains its own Project context snapshot for comparisons, retries, and branches.
+- **Install what you choose.** Discover separates integrated downloads from explore-only references. Downloads verify pinned file sizes and SHA-256 hashes. Installation needs internet access; installed inference, search, and speech have no cloud fallback and need additional disk space and working memory.
 
-Continuous debates, cited stage summaries, usage estimates, budget controls, and pacing remain available.
+Opt-in Web research, continuous debates, cited stage summaries, budget controls, model comparison, file chat, four workspace skins, and the answer workbench remain available. New conversations start with Web search off. Working Drafts stay in window memory; download important drafts as Markdown.
 
-File chat, local search, model filters, reasoning views, four workspace skins, and locally rendered equations remain available. Working Drafts stay in window memory; download important drafts as Markdown.
+Conversation history and source snapshots stay on your Mac and are unencrypted on disk. Local processing runs on the Mac; a chosen cloud Provider receives the prompt and selected context. Search queries go to the configured search service and page reads contact source websites, outside NearAI encrypted inference. Local processing is separate from NearAI verification. See the [privacy and trust model](https://github.com/tokenfunplus/cove/blob/main/docs/privacy.md).
 
-Conversations and source files are stored on your Mac. Timeline bookmarks stay in the browser profile where they were saved. Prompts, selected context, and extracted source text go to your chosen provider. Web search queries go to the configured search service and page reads contact source websites, outside NearAI encrypted inference. Request limits count calls rather than provider credits. See the [privacy and trust model](https://github.com/tokenfunplus/cove/blob/main/docs/privacy.md).
+**0.1.0-beta.9 · Apple Silicon · macOS 13+**  
+Local inference and speech require **macOS 13.3+**. The Mac app needs no Cove account; local models need no Provider Key.
 
-**0.1.0-beta.8 · Apple Silicon · macOS 13+**
+[**Explore Cove ↗**](https://www.hicove.io/) &nbsp;·&nbsp; [**Download beta ↓**](https://github.com/tokenfunplus/cove/releases/download/v0.1.0-beta.9/Cove-0.1.0-beta.9-arm64.dmg) &nbsp;·&nbsp; [**Source code ↗**](https://github.com/tokenfunplus/cove)
 
-[**Explore Cove ↗**](https://www.hicove.io/) &nbsp;·&nbsp; [**Download beta ↓**](https://github.com/tokenfunplus/cove/releases/download/v0.1.0-beta.8/Cove-0.1.0-beta.8-arm64.dmg) &nbsp;·&nbsp; [**Source code ↗**](https://github.com/tokenfunplus/cove)
-
-The published DMG is Developer ID signed and Apple notarized. See the [Beta 8 release notes and checksums](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.8), including schema 22 upgrade and rollback guidance. Detached publisher signatures accompany the download.
+The published DMG is Developer ID signed and Apple notarized, with detached verification files. See the [Beta 9 release notes and checksums](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9) for the package's signing, notarization, and detached verification evidence. Beta 9 upgrades beta.8 schema 22 through schema 27; older builds cannot open the upgraded database. Quit Cove and back up its data directory before upgrading if you need a rollback path. Keychain credentials are separate.
 
 ### Binance Studio
 
@@ -53,8 +53,10 @@ Personalize Binance Global with themes, layouts, and price effects. A Chrome / E
 
 | I want to… | Start here |
 | :--- | :--- |
-| Try Cove on my Mac | [Download the public beta](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.8) · Apple Silicon, macOS 13+ |
-| See Cove in action | [Explore the workflows](https://www.hicove.io/examples) · [Try the browser demo](https://www.hicove.io/app) with sample answers |
+| Try Cove on my Mac | [Download the public beta](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9) · Apple Silicon, macOS 13+ |
+| See Cove in action | [Explore local models, Projects, speech, and more](https://www.hicove.io/examples) · [Try the browser demo](https://www.hicove.io/app) with sample workflows |
+| Install local chat, search, or speech | [Local model catalog](https://github.com/tokenfunplus/cove/blob/main/docs/local-model-catalog.md) · [Speech guide](https://github.com/tokenfunplus/cove/blob/main/docs/local-speech.md) |
+| Reuse context across conversations | [Projects and independent context snapshots](https://github.com/tokenfunplus/cove/blob/main/docs/user-guide.md#reuse-project-background) |
 | Get started or explore the starter-key offer | [Cove setup and NEAR AI starter guide](https://www.hicove.io/starter) |
 | Research a question with sources | [Web search and saved evidence](https://github.com/tokenfunplus/cove/blob/main/docs/user-guide.md#let-a-model-search-the-web) |
 | Learn Cove or configure a debate | [User guide](https://github.com/tokenfunplus/cove/blob/main/docs/user-guide.md) · [Debate, summaries, budgets, and pacing](https://github.com/tokenfunplus/cove/blob/main/docs/debate.md) |
@@ -73,3 +75,4 @@ For Cove setup questions and community conversation, join the [Cove Discord](htt
 ---
 
 <p align="center"><b>where tokens meet ideas.</b><br><sub>TokenFunPlus</sub></p>
+
