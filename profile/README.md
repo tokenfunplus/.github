@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://tokenfunplus.github.io/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="#what-were-building"><b>Our projects</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9"><b>Download Cove</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.10"><b>Download Cove</b></a> &nbsp;·&nbsp;
   <a href="#build-with-us"><b>Build with us</b></a>
 </p>
 
@@ -17,27 +17,29 @@
 
 **AI chat for Mac · Public beta**
 
-<p><a href="https://www.hicove.io/"><img src="https://raw.githubusercontent.com/tokenfunplus/cove/v0.1.0-beta.9/docs/images/local-speech-discover.jpg" width="100%" alt="Cove On this Mac > Discover, showing managed local speech downloads in an isolated workspace. No personal history or credentials."></a></p>
+<p><a href="https://www.hicove.io/"><img src="https://raw.githubusercontent.com/tokenfunplus/cove/v0.1.0-beta.10/docs/images/cove-quick-panel-compact.png" width="100%" alt="The native Cove Quick Panel at compact size, with its composer focused and a synthetic Demo Provider selected."></a></p>
 
-Local models, saved sources, and reusable project context, in one Mac workspace. Choose local chat or a configured Provider, compare answers, research a question, and review revisions in the answer workbench.
+A short task, one shortcut away. Open Cove's Quick Panel, ask a question, and continue the saved conversation in your browser when you need more room. Local models, saved sources, speech, and Projects remain part of the workspace.
 
-**New in Beta 9:**
+**New in Beta 10:**
 
-- **Chat and search on this Mac.** Download integrated Qwen chat models and BGE document search. Select documents, inspect original sections, and attach chosen results. **Only on this Mac** rejects remote chat targets and suppresses Web research. Small-model answers remain experimental.
-- **Listen in English or Chinese.** Choose from five local speech bundles, read saved answers or selected passages, and export a WAV. Debate can read new participant turns sequentially; listening and generation have separate pause controls.
-- **Give Projects a shared starting point.** Reuse instructions, background, and selected files or webpages. Choose **Always include** or **Search when needed** for each material. Every turn retains its own Project context snapshot for comparisons, retries, and branches.
-- **Install what you choose.** Discover separates integrated downloads from explore-only references. Downloads verify pinned file sizes and SHA-256 hashes. Installation needs internet access; installed inference, search, and speech have no cloud fallback and need additional disk space and working memory.
+- **Open the Quick Panel.** Choose Open Quick Panel from the menu bar, or enable Quick Panel Shortcut in Launcher Settings and press **Control-Option-Space**. Type, paste text, or drop a supported file; the window grows with your draft and answer.
+- **Keep your place.** Pin the panel nearby, or press Escape to hide it with unsent text and attachments retained in memory. Scroll up to hold your reading position. After the response settles, **Continue in Cove** opens the saved conversation in your browser; unsent follow-up text stays in the panel.
+- **Recover local downloads.** Retry interrupted inference and speech downloads from validated partial files. The complete artifact still passes its pinned SHA-256 check before installation.
+- **See local work clearly.** Document search groups overlapping matches by original section and adds an optional similarity filter. Local chat shows waiting, preparation, and generation status; context review displays the effective local output budget. Similarity is a ranking cutoff, not a confidence score.
 
-Opt-in Web research, continuous debates, cited stage summaries, budget controls, model comparison, file chat, four workspace skins, and the answer workbench remain available. New conversations start with Web search off. Working Drafts stay in window memory; download important drafts as Markdown.
+Integrated Qwen chat models, BGE search over selected documents, five English/Chinese speech bundles, and Projects remain available. Only on this Mac rejects remote chat targets and suppresses Web research. Installation needs internet access and additional space; installed local processing has no cloud fallback. Small-model answers remain experimental.
 
-Conversation history and source snapshots stay on your Mac and are unencrypted on disk. Local processing runs on the Mac; a chosen cloud Provider receives the prompt and selected context. Search queries go to the configured search service and page reads contact source websites, outside NearAI encrypted inference. Local processing is separate from NearAI verification. See the [privacy and trust model](https://github.com/tokenfunplus/cove/blob/main/docs/privacy.md).
+Model comparison, optional Web research with saved sources, continuous debates and cited summaries, four workspace skins, and the answer workbench remain available. New conversations start with Web search off. Working Drafts stay in window memory; download important drafts as Markdown.
 
-**0.1.0-beta.9 · Apple Silicon · macOS 13+**  
+Conversation history and source snapshots stay on your Mac and are unencrypted on disk. A chosen cloud Provider receives the prompt and selected context. Search queries go to the configured search service and page reads contact source websites, outside NearAI encrypted inference. Local processing is separate from NearAI verification. See the [privacy and trust model](https://github.com/tokenfunplus/cove/blob/main/docs/privacy.md).
+
+**0.1.0-beta.10 · Apple Silicon · macOS 13+**  
 Local inference and speech require **macOS 13.3+**. The Mac app needs no Cove account; local models need no Provider Key.
 
-[**Explore Cove ↗**](https://www.hicove.io/) &nbsp;·&nbsp; [**Download beta ↓**](https://github.com/tokenfunplus/cove/releases/download/v0.1.0-beta.9/Cove-0.1.0-beta.9-arm64.dmg) &nbsp;·&nbsp; [**Source code ↗**](https://github.com/tokenfunplus/cove)
+[**Explore Cove ↗**](https://www.hicove.io/) &nbsp;·&nbsp; [**Download beta ↓**](https://github.com/tokenfunplus/cove/releases/download/v0.1.0-beta.10/Cove-0.1.0-beta.10-arm64.dmg) &nbsp;·&nbsp; [**Source code ↗**](https://github.com/tokenfunplus/cove)
 
-The published DMG is Developer ID signed and Apple notarized, with detached verification files. See the [Beta 9 release notes and checksums](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9) for the package's signing, notarization, and detached verification evidence. Beta 9 upgrades beta.8 schema 22 through schema 27; older builds cannot open the upgraded database. Quit Cove and back up its data directory before upgrading if you need a rollback path. Keychain credentials are separate.
+The published app and DMG are Developer ID signed, notarized, and stapled, and passed Gatekeeper assessment. See the [Beta 10 release notes and checksums](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.10) for verification files. Beta 10 keeps Beta 9's schema 27; Beta 8 and older builds cannot open it. Quit Cove and back up its data directory before upgrading if you need a rollback path. Keychain credentials are separate. Find prereleases under **Check for Updates > Check Beta Releases…** in the Cove menu.
 
 ### Binance Studio
 
@@ -53,7 +55,8 @@ Personalize Binance Global with themes, layouts, and price effects. A Chrome / E
 
 | I want to… | Start here |
 | :--- | :--- |
-| Try Cove on my Mac | [Download the public beta](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.9) · Apple Silicon, macOS 13+ |
+| Try Cove on my Mac | [Download the public beta](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.10) · Apple Silicon, macOS 13+ |
+| Open a short task from any app | [Quick Panel setup, shortcut, and browser handoff](https://github.com/tokenfunplus/cove/blob/v0.1.0-beta.10/docs/user-guide.md#use-the-quick-panel) |
 | See Cove in action | [Explore local models, Projects, speech, and more](https://www.hicove.io/examples) · [Try the browser demo](https://www.hicove.io/app) with sample workflows |
 | Install local chat, search, or speech | [Local model catalog](https://github.com/tokenfunplus/cove/blob/main/docs/local-model-catalog.md) · [Speech guide](https://github.com/tokenfunplus/cove/blob/main/docs/local-speech.md) |
 | Reuse context across conversations | [Projects and independent context snapshots](https://github.com/tokenfunplus/cove/blob/main/docs/user-guide.md#reuse-project-background) |
